@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Diamond Anyanwu//Fork and Ship//EN
+BEGIN:VEVENT
+UID:fork-and-ship-20261219@czardiamond
+DTSTAMP:20261210T103246Z
+DTSTART:20261219T150000Z
+DTEND:20261219T163000Z
+SUMMARY:Fork & Ship — Open-Source Demo Day
+DESCRIPTION:Live demos of free open-source alternatives to paid AI tools\, forked and customised by Diamond — ComfyUI\, VoiceStudio\, AppFlowy\, Cap\, Chatwoot\, Cal.diy and more. Joining link shared with confirmed RSVPs. RSVPs close Friday\, December 18\, 2026.
+LOCATION:Online — joining link shared with confirmed RSVPs
+ORGANIZER;CN=Diamond Anyanwu:mailto:anyanwudiamond@gmail.com
+END:VEVENT
+END:VCALENDAR
